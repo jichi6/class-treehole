@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+treehole.db
+treehole.db-journal
+treehole.db-shm
+treehole.db-wal
+tests/_tmp_*/
